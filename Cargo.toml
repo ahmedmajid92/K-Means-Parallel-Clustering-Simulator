@@ -1,0 +1,12 @@
+[package]
+name = "kmeans_parallel"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rayon = "1.10"          # Data parallelism via par_iter + custom thread pools
+eframe = "0.29"         # egui framework for native windowed app
+egui = "0.29"           # Immediate-mode GUI
+egui_plot = "0.29"      # 2D scatter plots and line charts
+rand = "0.8"            # Random number generation for data points
+rand_distr = "0.4"      # Normal (Gaussian) distribution for blob generation
